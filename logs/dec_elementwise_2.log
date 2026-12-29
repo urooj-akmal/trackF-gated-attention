@@ -1,0 +1,51 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+device=cuda  train=6838  dev=359  test=1266  dropped_train=276  dropped_test=53  vocab=9497  test_unk=0.0172
+objective=full  gate=elementwise  seed=2  model=256x4x4  max_len=256
+parameters=8,294,681
+epoch 01  train_loss=7.4856  dev_loss=4.8699  dev_ppl=130.30  lr=2.51e-04
+epoch 02  train_loss=4.4604  dev_loss=4.0582  dev_ppl=57.87  lr=5.00e-04
+epoch 03  train_loss=3.9821  dev_loss=3.8381  dev_ppl=46.44  lr=4.99e-04
+epoch 04  train_loss=3.7785  dev_loss=3.6949  dev_ppl=40.24  lr=4.97e-04
+epoch 05  train_loss=3.6514  dev_loss=3.6157  dev_ppl=37.18  lr=4.92e-04
+epoch 06  train_loss=3.5493  dev_loss=3.5359  dev_ppl=34.33  lr=4.86e-04
+epoch 07  train_loss=3.4581  dev_loss=3.4753  dev_ppl=32.31  lr=4.79e-04
+epoch 08  train_loss=3.3828  dev_loss=3.4224  dev_ppl=30.64  lr=4.70e-04
+epoch 09  train_loss=3.3159  dev_loss=3.4077  dev_ppl=30.20  lr=4.59e-04
+epoch 10  train_loss=3.2570  dev_loss=3.3394  dev_ppl=28.20  lr=4.47e-04
+epoch 11  train_loss=3.1992  dev_loss=3.2878  dev_ppl=26.78  lr=4.34e-04
+epoch 12  train_loss=3.1462  dev_loss=3.2565  dev_ppl=25.96  lr=4.19e-04
+epoch 13  train_loss=3.0931  dev_loss=3.2241  dev_ppl=25.13  lr=4.04e-04
+epoch 14  train_loss=3.0449  dev_loss=3.1916  dev_ppl=24.33  lr=3.87e-04
+epoch 15  train_loss=2.9961  dev_loss=3.1585  dev_ppl=23.53  lr=3.69e-04
+epoch 16  train_loss=2.9520  dev_loss=3.1233  dev_ppl=22.72  lr=3.50e-04
+epoch 17  train_loss=2.9102  dev_loss=3.1022  dev_ppl=22.25  lr=3.31e-04
+epoch 18  train_loss=2.8720  dev_loss=3.0852  dev_ppl=21.87  lr=3.11e-04
+epoch 19  train_loss=2.8363  dev_loss=3.0576  dev_ppl=21.28  lr=2.91e-04
+epoch 20  train_loss=2.8044  dev_loss=3.0356  dev_ppl=20.81  lr=2.71e-04
+epoch 21  train_loss=2.7748  dev_loss=3.0284  dev_ppl=20.66  lr=2.50e-04
+epoch 22  train_loss=2.7452  dev_loss=3.0125  dev_ppl=20.34  lr=2.29e-04
+epoch 23  train_loss=2.7202  dev_loss=2.9984  dev_ppl=20.05  lr=2.09e-04
+epoch 24  train_loss=2.6974  dev_loss=2.9832  dev_ppl=19.75  lr=1.89e-04
+epoch 25  train_loss=2.6754  dev_loss=2.9747  dev_ppl=19.58  lr=1.69e-04
+epoch 26  train_loss=2.6556  dev_loss=2.9704  dev_ppl=19.50  lr=1.50e-04
+epoch 27  train_loss=2.6394  dev_loss=2.9612  dev_ppl=19.32  lr=1.31e-04
+epoch 28  train_loss=2.6236  dev_loss=2.9541  dev_ppl=19.19  lr=1.13e-04
+epoch 29  train_loss=2.6096  dev_loss=2.9493  dev_ppl=19.09  lr=9.64e-05
+epoch 30  train_loss=2.5974  dev_loss=2.9472  dev_ppl=19.05  lr=8.07e-05
+epoch 31  train_loss=2.5864  dev_loss=2.9401  dev_ppl=18.92  lr=6.61e-05
+epoch 32  train_loss=2.5760  dev_loss=2.9378  dev_ppl=18.87  lr=5.27e-05
+epoch 33  train_loss=2.5684  dev_loss=2.9345  dev_ppl=18.81  lr=4.07e-05
+epoch 34  train_loss=2.5622  dev_loss=2.9322  dev_ppl=18.77  lr=3.01e-05
+epoch 35  train_loss=2.5571  dev_loss=2.9318  dev_ppl=18.76  lr=2.11e-05
+epoch 36  train_loss=2.5525  dev_loss=2.9313  dev_ppl=18.75  lr=1.35e-05
+epoch 37  train_loss=2.5497  dev_loss=2.9293  dev_ppl=18.71  lr=7.65e-06
+epoch 38  train_loss=2.5469  dev_loss=2.9290  dev_ppl=18.71  lr=3.41e-06
+epoch 39  train_loss=2.5463  dev_loss=2.9289  dev_ppl=18.71  lr=8.54e-07
+epoch 40  train_loss=2.5459  dev_loss=2.9288  dev_ppl=18.71  lr=0.00e+00
+
+best_epoch=39  TEST full_ppl=18.85  TEST answer_ppl=11.83
+greedy exact match=2/100  format_rate=0.63
+sanity checks: {"masking": {"causality_before_perturbation": true, "padding_invariance": true}, "order_sensitivity": {"real_test_perplexity": 18.851298487002747, "shuffled_is_harder": true, "shuffled_test_perplexity": 9215.563602802278}}
+saved checkpoint: results/decoder_refined/elementwise_full_seed2.pt
+saved metrics:    results/decoder_refined/elementwise_full_seed2.json
+saved curve:      figures/decoder_refined/elementwise_full_seed2.png

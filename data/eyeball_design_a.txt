@@ -1,0 +1,102 @@
+
+===== TRAIN / math =====
+[gsm8k] Two old ladies spent the afternoon walking through Central Park. The first lady walked twice as far as the second lady. If the second lady walked four miles, what is the combined total distance, in miles, the two ladies walked?
+[gsm8k] Your video streaming subscription costs $14 a month. If you're evenly splitting the cost with your friend, how much do you pay in total after the first year for this service?
+[gsm8k] During a day at the farm, Annie picked eight pints of blueberries. Kathryn picked two pints more than Annie, and Ben picked three pints fewer than Kathryn. How many pints, in total, did the three pick together?
+[gsm8k] Anna spent 1/4 of her money, and now she has $24 left. How much did she have originally?
+[gsm8k] Jill can run up a hill at 9 feet/second and down a hill at 12 feet/second. How long does it take her to run up and down a 900 foot hill?
+[gsm8k] A chocolate cake needs 3 eggs per cake. Cheesecake requires 8 eggs for each cheesecake. How many more eggs are needed for 9 cheesecakes than are needed for 5 chocolate cakes?
+[gsm8k] Archibald and his brother are playing tennis against each other. Archibald has won 12 games and his brother has won 18. What percentage of games has Archibald won?
+[gsm8k] A special school has a deaf-student population 3 times its blind-student population. If there are 180 students in total, how many blind students are there?
+[gsm8k] Fred spent half of his allowance going to the movies. He washed the family car and earned 6 dollars. What is his weekly allowance if he ended with 14 dollars?
+[gsm8k] Ellie has 8 pairs of shoes. Riley has 3 fewer. How many pairs of shoes do they have in all?
+[gsm8k] Bob can shuck 10 oysters in 5 minutes. How many oysters can he shuck in 2 hours?
+[gsm8k] On a particular week, Fatima's restaurant served 25 people food and drinks, and 3/5 of that number came to buy coffee. How many people did not buy coffee in the restaurant?
+[gsm8k] Three local dance studios have 376 students. The first two have 110 and 135 students. How many students does the third studio have?
+[gsm8k] Katya sold 8 glasses of lemonade and Ricky sold 9 glasses of lemonade. If Tina sold twice as many as Katya and Ricky's combined sales, how many more glasses of lemonade than Katya did Tina sell?
+[gsm8k] Tom buys 20 shares of a stock that costs $3 each. He sells 10 of those shares for $4 each. The rest of the shares end up doubling in value. How much profit does he make?
+
+===== TRAIN / code =====
+[codealpaca] Write a function that checks if a given string contains a valid date.
+[codealpaca] Write a code snippet to implement bubble sorting in an array of 10 numbers.
+[codealpaca] Write a SQL query to get the titles and release dates of all the movies from the Movies table released in the year 2019.
+[codealpaca] Write Javascript code to select all div elements with the class "container".
+[codealpaca] Construct an SQL query to delete the records whose age is greater than 30.
+[codealpaca] Create a HTML page which includes two input fields and a button that generates output field that should contain the sum of the two numbers given in the two input fields.
+[codealpaca] Write a JavaScript code for the following action: When the user types "I'm hungry!" in the text box, the system will show an alert saying "Go make some food then!".
+[codealpaca] Create a React component with the following features: - Has two inputs - On entering content in the first input, it will automatically update the content in the second input
+[codealpaca] Design a search system in Python with two methods (or functions) one method "add" to add a keyword and value, the other "search" to search by a keyword return the corresponding value.
+[codealpaca] Write a C++ program that prints out the prime numbers up to 100.
+[codealpaca] Write a Python class that has two variables 'name' and 'age' and a method to print the values of both variables.
+[codealpaca] Design a JavaScript class for a bank account with one private variable, account_balance. The class should have one public function, deposit(amount) that adds the given amount to the account_balance variable and prints the balance.
+[codealpaca] Create a React component that takes two props, a message and a color, and displays the message with the desired color.
+[codealpaca] Construct a SQL query that gets the average salary of all employees who work in Department A
+[codealpaca] Create a HTML page to show a red circle with a border radius of 50%.
+
+===== TRAIN / logic =====
+[proofwriter] The cat is green. If the cat is cold then the cat is green. The cat is green.
+[folio] Each building is tall. Everything tall has height. All buildings are magnificent.
+[folio] Sūduva Marijampolė holds the Lithuanian Super Cup. Sūduva Marijampolė is a soccer team. Some soccer team holds the Lithuanian Super Cup.
+[folio] Robert Zimmer was a philosopher born in Germany. Robert Zimmer is an essayist. Robert Zimmer was born in 1953. Every essayist is a writer. Robert Zimmer is German.
+[folio] No homework is fun. Some reading is homework. Some reading is fun.
+[folio] Adam owns cars. Adam has a favorite car. Among the cars he owns, Adam's favorite car is European. Adam broke his favorite car. Adam owns a Japanese car.
+[folio] Adventures of Rusty is a drama film and children's film. Columbia Pictures produced Adventures of Rusty. Tintin was produced by Paramount. Tintin is an adventure film. Columbia pictures produced some drama film.
+[folio] No people who do not admit a mistake are good teachers. Some well-informed people are people who do not admit a mistake. Some good teachers are not well-informed people.
+[folio] All Senate Republicans are elected officials. Some elected officials are not conservatives. Some conservatives are not Senate Republicans.
+[folio] Deborah Wallace is a Scottish-born actress, playwright, and producer. Psyche is a play based on the life of James Miranda Barry. Homesick, Psyche and The Void are plays by Deborah Wallace. Deborah Wallace co-produced Gasland. Gasland was coproduced by the same person Homesick was from.
+[proofwriter] Anne is cold. Anne is kind. Harry is rough. All young, rough people are furry. If someone is rough and smart then they are furry. Anne is not kind.
+[folio] Luzon is an island in the Philippines. In December 1999, an earthquake struck Luzon. People died in the December 1999 earthquake in Luzon. Leyte is an island in the Philippines.
+[proofwriter] Harry is not kind. Harry is nice. Harry is not rough. Green things are nice. All rough things are nice. If Harry is furry and Harry is green then Harry is kind. Harry is not red.
+[proofwriter] Dave is big. Dave is furry. Dave is kind. Dave is young. Fiona is big. Fiona is furry. Fiona is kind. Fiona is quiet. Fiona is white. Fiona is young. Kind, quiet people are nice. Furry people are quiet. Fiona is nice.
+[folio] Drishti is an open-source software. Open-source software is free to modify. Drishti is free to modify.
+
+===== VAL / math =====
+[svamp] The ring toss game at the carnival made 325 dollars in the first 154 days and 114 dollars in the remaining 57 days. How much did they make per day in the remaining 57 days at the carnival?
+[svamp] At the arcade Dave had won 19 tickets. If he used 12 to buy some toys and 7 more to buy some clothes. How many more tickets did Dave use to buy toys than he did to buy clothes?
+[svamp] White t - shirts can be purchased in packages. If mom buys 66 white t - shirts where each package has 3 white t - shirts. How many packages will she have?
+[svamp] Jessie weighed 92 kilograms. After she started to go jogging everyday she lost 56 kilograms in the first week and 99 kilograms in the second week. How much did she weigh after the first week of jogging?
+[svamp] The bananas in Philip's collection are organized into 196 groups. If there are a total of 392 bananas in Philip's banana collection. How big is each group?
+[svamp] 6 birds were sitting on the fence. 4 more birds and 8 more storks came to join them. How many birds are sitting on the fence?
+[svamp] There are 11 baskets of peaches. Each basket has 10 red peaches and 18 green peaches. How many peaches are in the baskets altogether?
+[svamp] Frank was reading through his favorite book. The book had 193 pages equally distributed over 15 chapters. It took Frank 660 days to finish the book. How many chapters did he read per day?
+[svamp] Jerry had 5 action figures and 2 books on a shelf in his room. Later he added 9 more books to the shelf. How many more books than action figures were on his shelf?
+[svamp] He then went to see the oranges being harvested. He found out that they harvest 74 sacks per day and discard 71 of them. How many sacks of oranges will they have after 51 days of harvest?
+[svamp] Marco and his dad went strawberry picking. Together their strawberries weighed 20 pounds. His dad's strawberries weighed 17 pounds. How much did marco's strawberries weigh?
+[svamp] The school is planning a field trip. The school has 24 classrooms. There are 120 students in the school with each classroom having the same number of students. There are 84 seats on each school bus. How many students are in each class?
+[svamp] Julia played tag with 9 kids on monday, 7 kids on tuesday and 96 kids on wednesday. How many more kids did she play with on monday than on tuesday?
+[svamp] For Gwen's birthday she received 7 dollars. She spent some money and has 5 dollars left with her. How much money did she spend?
+[svamp] Helen the hippo and her friends are preparing for thanksgiving at Helen's house. Helen baked 519 chocolate chip cookies and 300 raisin cookies yesterday. And she baked 280 raisin cookies and 359 chocolate chip cookies this morning. How many more raisin cookies did Helen bake yesterday compared to today?
+
+===== VAL / code =====
+[mbpp] Write a function to find the n-th power of individual elements in a list using lambda function.
+[mbpp] Write a function to check if a binary tree is balanced or not.
+[mbpp] Write a function to find the surface area of a cylinder.
+[mbpp] Write a python function to choose points from two ranges such that no point lies in both the ranges.
+[mbpp] Write a python function to find gcd of two positive integers.
+[mbpp] Write a function to check if the given tuples contain the k or not.
+[mbpp] Write a function to count the number of sublists containing a particular element.
+[mbpp] Write a function to find the number of flips required to make the given binary string a sequence of alternate characters.
+[mbpp] Write a function to check whether the given number is undulating or not.
+[mbpp] Write a function to find the circumference of a circle.
+[mbpp] Write a python function to remove odd numbers from a given list.
+[mbpp] Write a python function to count unequal element pairs from the given array.
+[mbpp] Write a function to find the maximum difference between available pairs in the given tuple list.
+[mbpp] Write a function to match two words from a list of words starting with letter 'p'.
+[mbpp] Write a function to convert tuple to a string.
+
+===== VAL / logic =====
+[logiqa_nli] A research study revealed that, in most cases, once existing highways near urban areas are widened and extended in an attempt to reduce traffic congestion and resulting delays for motorists, these problems actually increase rather than decrease. The statement 'Widened and extended roads tend to attract many more motorists than used them before their improvement' most helps to explain the discrepancy between the intended results of the highway improvements and the results revealed in the study.
+[logiqa_nli] Environment minister: Because of our concern about global warming, this country has committed itself to reducing its emissions of carbon dioxide substantially over the next ten years. Since trees absorb carbon dioxide, planting large numbers of trees will help us fulfill our commitment. If true, the statement that many climate researchers believe that global warming is such an urgent problem that carbon dioxide emissions should be substantially reduced in less than ten years would most weaken the environment minister's argument.
+[logiqa_nli] The skulls and pelvis of some dinosaurs have the same characteristics as those of all modern birds, but not all dinosaurs have such characteristics. Some scientists claim that all animals with such characteristics are dinosaurs. Modern birds are dinosaurs can be deduced according to the above statements and the claims of scientists.
+[logiqa_nli] Administrative leadership, as a kind of behavior, refers to the process of dominating, leading and guiding the leader under a certain administrative environment in order to achieve certain administrative goals. The statement 'The tax bureau called on taxpayers to make online declarations' does not belong to the executive leadership.
+[logiqa_nli] Aerobics instructor: Compared to many forms of exercise, kickboxing aerobics is highly risky. Overextending when kicking often leads to hip, knee, or lower-back injuries. Such overextension is very likely to occur when beginners try to match the high kicks of more skilled practitioners. To reduce the risk of injuries, beginners at kickboxing aerobics should avoid trying to match the high kicks of more skilled practitioners is most strongly supported by the aerobics instructor's statements.
+[logiqa_nli] A law firm has a staff of 12. Some people can't use a computer. (3) The director can't use a computer. Only one person will use computers in a law firm.
+[logiqa_nli] Heroin is sometimes allowed as a painkiller in hospitals to treat critically ill patients. In fact, this should be prohibited. Because, drug traffickers will obtain heroin through this channel, causing serious harm to society. The statement 'The amount of heroin used for pain relief is insignificant compared to the amount used for illegal transactions' will weaken the above argument most.
+[logiqa_nli] Psychological implication refers to the use of implicit and indirect methods to affect the psychology and behavior of others. The effect of suggestion often makes others unconsciously act in a certain way, or accept certain opinions or beliefs uncritically. Don't smoke in the classroom! has no psychological implication.
+[logiqa_nli] Modern physicians often employ laboratory tests, in addition to physical examinations, in order to diagnose diseases accurately. Insurance company regulations that deny coverage for certain laboratory tests ttherefore decrease the quality of medical care provided to patients. The assumption that many patients who might benefit from the uncovered laboratory tests do not have any form of health insurance would serve to justify the conclusion above.
+[logiqa_nli] An evaluation agency conducted a social survey to evaluate the popularity of books. The results show that the sales volume of life books exceeds that of science and technology books, so the popularity of life books is higher than that of science and technology books. Sales only partly reflect the popularity of books can best refute the above argument.
+[logiqa_nli] At Tromen University this semester, some students taking French Literature 205 are also taking Biology 218. Every student taking Biology 218 at Tromen is a biology major. Ttherefore, some of the students taking French Literature 205 are not French-literature majors. The conclusion drawn above follows logically if there are more biology majors than there are French-literature majors is assumed to be true at Tromen University.
+[logiqa_nli] A year ago the government reduced the highway speed limit, and in the year since, there have been significantly fewer highway fatalities than there were in the previous year. Ttherefore, speed limit reduction can reduce traffic fatalities. The argument is most vulnerable to the criticism that it takes for granted that the number of traffic fatalities the year before the new speed limit was introduced was not abnormally high.
+[logiqa_nli] Only people who are willing to compromise should undergo mediation to resolve their conflicts. Actual litigation should be pursued only when one is sure that one' s position is correct. People whose conflicts are based on ideology are unwilling to compromise. People whose conflicts are not based on ideology should attempt to resolve their conflicts by means of litigation must be true if the statements above are true.
+[logiqa_nli] Xiao Li said, I passed all the exams this time and got my motor vehicle driver's license. If what Xiao Li said is not true, then Xiao Li failed in one subject at most.
+[logiqa_nli] Premeditated intention refers to the mental attitude of the perpetrator to commit a criminal act after a period of preparation after a criminal intention. A certain relationship with his wife, while its sleep strangled it, and then destroyed the body to disappear is not premeditated intention.

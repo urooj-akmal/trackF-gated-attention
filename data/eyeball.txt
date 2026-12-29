@@ -1,0 +1,153 @@
+
+===== A_TRAIN / math =====
+[gsm8k] Dennis collected 10 rocks. He put all of them in his aquarium but his fish ate half of them. He was able to make the fish spit two out. How many of Dennis's rocks are left?
+[gsm8k] Micah picks 2 dozen strawberries from the field. He eats 6 and saves the rest for his mom. How many strawberries are there for his mom?
+[gsm8k] Matthew, the baker, arrives at work early every morning to make his famous caramel-apple coffee cakes for the day. It usually takes Matthew 1 hour to assemble ingredients, 1.5 hours to bake the cakes, and another 1 hour to decorate each cake with cinnamon sprinkles. One day, Matthew's oven failed to reach the correct temperature and it took twice as long for the cakes to bake as they usually take. On that day, how long did it take, in hours, for Matthew to make his famous caramel-apple coffee cakes?
+[gsm8k] Jim buys a package of 20 car washes. Since He bought a package he only has to pay 60%. A carwash normally costs 15 dollars. How much did he pay for the package?
+[gsm8k] Dustin and Sam are both reading. Dustin can read 75 pages in an hour. Sam can read 24 pages in an hour. How many more pages does Dustin read in 40 minutes compared to Sam?
+[gsm8k] Mike began to train to play basketball every day for a tournament. One day he plays a maximum of 2 hours. After a week of training, he increased the maximum time to 3 hours. How many hours did Mike train during the first two weeks?
+[gsm8k] In a town, there is a multi-story parking lot, which has room for 425 cars. The parking lot has 5 levels, each of the same size. How many more cars can one level fit if there are already 23 parked cars on that level?
+[gsm8k] A store is comparing their profits throughout the year. They had profits of $1,500 in the first quarter of the year, $3,000 in the third quarter, and $2,000 in the fourth quarter. If their annual profits are $8,000, how much profit, in dollars, did they make in the second quarter?
+[gsm8k] On a 16 GB (gigabyte) capacity USB drive, 50% is already busy. Calculate the number of gigabytes still available.
+[gsm8k] John gave his fiancee a $4000 ring on their engagement day, a $2000 car as a gift on their wedding day, and a diamond brace twice as expensive as the ring he gave her during the engagement. What's the worth of the presents John gave to her fiancee?
+[gsm8k] Sarah decided to pull weeds from her garden. On Tuesday she pulled 25 weeds. The next day she pulled three times the number of weeds she did the day before. On Thursday her allergies bothered her and she could only pull up one-fifth of the weeds she pulled on the day before. Finally, on Friday it rained for half the day and she managed to pull up 10 fewer weeds than she did on Thursday. In total, how many weeds did she pull up?
+[gsm8k] For Halloween, Taquon, Mack and Jafari put their candy together and they had 418 pieces of candy. If Taquon and Mack each had 171 pieces of candy, how many pieces of candy did Jafari start with?
+[gsm8k] Jim decides to buy mayo in bulk. He can buy 1 gallon of mayo at Costco for 8 dollars. At the normal store, a 16-ounce bottle costs $3. How much money does he save by buying the gallon container?
+[gsm8k] Caroline has 40 pairs of socks. She loses 4 pairs of socks at the laundromat. Of the remaining pairs of socks, she donates two-thirds to the thrift store. Then she purchases 10 new pairs of socks, and she receives 3 new pairs of socks as a gift from her dad. How many pairs of socks does Caroline have in total?
+[gsm8k] Lola plays basketball on her school team. Her team scored twice at many points at their last home game than their first away game. At the second away game, they scored eighteen points more than the previous away game. At the third away game, they scored two more points than at their second. If Lola's team scored 62 points at their last home game, how many points do they have to score in their next game to bring their cumulative points up to four times the score from their last home game?
+
+===== A_TRAIN / code =====
+[codealpaca] Write a function to find the path from a source point to a destination point in a given 2D array. Array: [[0, 1, 0, 0, 0], [0, 1, 0, 1, 0], [1, 0, 0, 1, 0], [0, 0, 0, 1, 0]] Source Point: [0, 0] Destination Point: [3, 4]
+[stackoverflow] Django insert into list if doesn't contain it I want to insert into the notifications list, one notification of each type. and I have this: Result from the initial query (I guess is a list with queryset), named notifications : And the restriction that I have is: My question is, how do I get inside the notifications list to get the attribute notificationType.priority to see is that number isn't inside notifications list.
+[stackoverflow] Generate list of objects named recursively My goal is to get a list of Objects named recursively dynamically. This is the code I tried. I want the object_list to be [Object_0, Object_1, Object_2, Object_3, Object_4] This is the error:
+[codealpaca] Write an instruction for a GPT model to generate a response when it is given a given an English sentence as input. "How are you today?"
+[codealpaca] Without using any built-in functions, generate a Python code to remove the duplicated elements in a list
+[stackoverflow] List of tuples to dictionary Here's how I'm currently converting a list of tuples to dictionary in Python: Is there a better way? It seems like there should be a one-liner to do this.
+[stackoverflow] Python: defining my own operators? I would like to define my own operator. Does python support such a thing?
+[stackoverflow] Using block of statements vs using functions in python Which one is better in terms of performance: vs
+[stackoverflow] Regex to find a string python I have a string What is the Regex to find ABCDXYZ in Python
+[stackoverflow] How can I quickly dump a query result set into JSON? This doesn't work!!
+[codealpaca] In the following code, identify the list of variables present. def f(x): y = 2 * x z = x ** y w = [x, y, z] return w
+[codealpaca] Generate a graphical representation of a dataset. The following data describes the height of students in grade 8: X: 155 cm , 159 cm , 166 cm , 165 cm, 186 cm Y: 50 kg , 60 kg , 55 kg, 45 kg , 75 kg
+[stackoverflow] How to create Dict from array in python Have: numpy array.... want
+[stackoverflow] Can the Kivy language access inherited layouts and widgets? Can the kivy language access inherited layouts and widgets? I want to create one basic BoxLayout that contains the styling and title Label for my widget. I want to be able to inherit from this widget and add additional widgets in different positions. Above is my basic running widget. I want NewBar's "2" Label to be located before SimpleBar's 'hi' Label like below. I know that - can negate items. However, <-NewBar> removes all of my styling. Is there any way to do this in the kivy language?
+[stackoverflow] datetime.datetime.utcnow() why no tzinfo? Why does this datetime not have any tz info say its a utc date.
+
+===== A_TRAIN / logic =====
+[logiqa_nli] Wittgenstein was a student of Moore, a famous philosopher at Cambridge University. One day, philosopher Russell asked Moore, who is your best student? Moore said without hesitation: Wittgenstein. why? because among all the students, only he always showed a blank look when listening to the class, and there were always endless questions. later, Wittgenstein is more famous than Russell. Someone asked, why did Russell fall behind? Wittgenstein said: he has no problem. Finding problems is the premise of continuous progress is intended to be illustrated by the paragraph.
+[proofwriter] Dave is red. Dave is round. Dave is young. Young, red people are smart. Dave is young.
+[proofwriter] Erin is quiet. All big, quiet things are white. Erin is quiet.
+[proofwriter] Erin is nice. Fiona is blue. If someone is nice then they are blue. If Erin is red and Erin is nice then Erin is round. All rough people are big. If Fiona is blue then Fiona is round. Kind people are big. If someone is big then they are round. Fiona is not rough.
+[logiqa_nli] Less than 10 percent of the world's people, and of the participants in combat sports worldwide, are left-handed. However, a majority of top-level competitors in combat sports worldwide are left-handed. The statement 'A significant number of left-handed competitors in combat sports have trained under coaches who have forced them to fight from right-handed positions and angles' most helps to resolve the discrepancy presented in the passage.
+[proofwriter] Erin is blue. Fiona is round. Gary is blue. All smart people are quiet. Fiona is not round.
+[logiqa_nli] Zhang Jing said: only official representatives can speak. Liu Qiang said: no! Li Gui is also the official representative, but he did not speak. Liu Qiang's answer is to misinterpret Zhang Jing's words as no official representative spoke.
+[logiqa_nli] Public policy is an action plan or action rule formulated by a social public authority in a specific situation to achieve a certain goal. According to the above definition, public authorities and non-governmental public organizations is not a public policy.
+[proofwriter] Anne is kind. Anne is quiet. Anne is white. All white things are round. If something is round then it is furry. If Anne is big and Anne is round then Anne is kind. Green things are big. Furry things are green. All quiet things are big. Round, furry things are quiet. If Anne is kind then Anne is big. Anne is furry.
+[logiqa_nli] To date, most of the proposals that have been endorsed by the Citizens League have been passed by the city council. Thus, any future proposal that is endorsed by the Citizens League will probably be passed as well. The pattern of reasoning in which the argument 'Most of the editors who have worked for the local newspaper have not been sympathetic to local farmers. Thus, if the newspaper hires someone who is sympathetic to local farmers, they will probably not be hired as an editor' is most similar to that in the argument above.
+[logiqa_nli] Convergence means that in the process of social interaction, one party can grasp the psychological state of the other party and experience the other's psychology in a place. Convergence is 'We're both miserable people in the same miserable situation.'
+[proofwriter] Bob is furry. Harry is young. If something is furry then it is quiet. Harry is red.
+[proofwriter] The bear is young. Round things are big. All young things are round. If something is big then it is kind. The bear does not need the bear.
+[proofwriter] Dave is blue. Dave is red. Dave is smart. All cold things are rough. If something is red then it is blue. All blue, smart things are red. Rough, blue things are round. Smart, blue things are cold. Blue things are red. Dave is not rough.
+[logiqa_nli] Malik said Austin was surprised that Premier Zhou said the Chinese people's government believed that any resolution on China's complaint passed by the Security Council without the participation of representatives of the Chinese people would be illegal. Austin expresses surprise.
+
+===== A_VAL / math =====
+[svamp] A farmer had 105 green tomatoes and 71 red tomatoes in his garden. If he picked 137 tomatoes. How many tomatoes are left?
+[svamp] Paco had 6 cookies. He gave 30 cookies to his friend and ate 23 cookies. How many more cookies did he give to his friend than those he ate?
+[svamp] The Razorback shop makes $ 210 dollars off each jersey and $ 240 off each t-shirt. During the Arkansas and Texas tech game they sold 177 t-shirts and 23 jerseys. How much more does a t-shirt cost than a jersey?
+[svamp] Paco had 26 salty cookies and 17 sweet cookies. He ate 14 sweet cookies and 9 salty cookies. How many salty cookies did Paco have left?
+[svamp] Friends of Katie had 57 games and she had 63 ds games. How many more games does Katie have than her friends?
+[svamp] Josh had 22 marbles in his collection. He found 13 marbles ones while he lost 5 marbles. How many marbles does he have now?
+[svamp] Jerry had 5 action figures and 9 books on a shelf in his room. Later he added 7 more action figures to the shelf. How many more action figures than books were on his shelf?
+[svamp] Robin has some packages of gum. There are 7 pieces in each package. Robin has 6 extra pieces of gum. In all the number of pieces of gums robin has is 41. How many packages does Robin have?
+[svamp] 4 birds and 46 storks were sitting on the fence. 6 more birds came to join them. How many birds are sitting on the fence?
+[svamp] Last week Fred had 78 dollars and Jason had 31 dollars. Jason delivered newspapers and now has 57 dollars. Fred washed cars over the weekend and now has 90 dollars. How much money did Jason earn by delivering newspapers?
+[svamp] He then went to see the oranges being harvested. He found out that they harvested 54 sacks of oranges. How many days did it take to harvest them if they harvested 18 sacks of oranges per day?
+[svamp] Mary is baking a cake. The recipe calls for 12 cups of flour 5 cups of sugar and 49 cups of salt. She already put in 11 cups of flour. How many more cups of flour does she need to add?
+[svamp] Zachary did 44 push-ups in gym class today. David did 58 more push-ups than zachary. How many push-ups did Zachary and David do altogether?
+[svamp] The grasshopper and the frog had a jumping contest. The grasshopper jumped 31 inches and the frog jumped 35 inches. How much did they jump altogether?
+[svamp] Kelly gives away 91 nintendo games. How many did she have initially if she still has 92 games left?
+
+===== A_VAL / code =====
+[mbpp] Write a python function to print negative numbers in a list.
+[mbpp] Write a function to convert all possible convertible elements in the list to float.
+[mbpp] Write a function to interleave lists of the same length.
+[mbpp] Write a python function to find the slope of a line.
+[mbpp] Write a function to perform index wise addition of tuple elements in the given two nested tuples.
+[mbpp] Write a function to find the maximum product from the pairs of tuples within a given list.
+[mbpp] ## write a function to find the minimum number of jumps to reach the end of the array for the given array of integers where each element represents the max number of steps that can be made forward from that element. > indented block > indented block
+[mbpp] Write a python function to count number of cubes of size k in a cube of size n.
+[mbpp] Write a function to convert an integer into a roman numeral.
+[mbpp] Write a python function to split a string into characters.
+[mbpp] Write a function to check if all values are same in a dictionary.
+[mbpp] Write a function to find the surface area of a cuboid.
+[mbpp] Write a function to find the next smallest palindrome of a specified number.
+[mbpp] Write a python function to check whether the given strings are rotations of each other or not.
+[mbpp] Write a function to find the occurrence and position of the substrings within a string.
+
+===== A_VAL / logic =====
+[folio] All kids are young. All toddlers are kids. If someone is young, then they are not elderly. All pirates are seafarers. If Nancy is not a pirate, then Nancy is young. If Nancy is not a toddler, then Nancy is a seafarer. Nancy is a pirate.
+[folio] Books contain tons of knowledge. When a person reads a book, that person gains knowledge. If a person gains knowledge, they become smarter. Harry read the book "Walden" by Henry Thoreau. Harry is smarter than before.
+[folio] Naive cynicism was proposed by Justin Kruger and a colleague. Thomas Gilovich is a colleague of Justin Kruger. Naive cynicism is a philosophy of mind. Thomas Gilovich worked on philosophies of mind.
+[folio] Everyone who took the bar exam can read. All lawyers took the bar exam. Everyone who took the bar exam is knowledgeable about criminal procedures. All people who got a score of 180 on the LSAT can read. No elephants can read. If Mike can not read or is not an elephant, then Mike either took the bar exam or can read. Mike did not take the bar exam and is not both knowledgeable about criminal procedures and someone who got 180 on the LSAT.
+[folio] All phones are things. All cell phones are phones. All iPhones are cell phones. All employees are wage earners. All wage earners are human. Jack is either an employee or a wage earner. Jack is either a human or a phone. Jack is a thing.
+[folio] If a person plays an instrument in a concert, they are good at playing this kind of instrument. Peter plays piano, violin, and saxophone. Peter plays piano in a concert. Oliver and Peter both play instruments in a concert. Oliver plays a different musical instrument from Peter in the concert. Oliver plays piano in the concert.
+[folio] No professional tennis umpires are professional tennis players. If you are a World Tour player, then you are a professional tennis player. All Grand Slam champions are World Tour players. All Grand Slam umpires are professional tennis umpires. Nadal is a World Tour player or a Grand Slam champion Nadal is a Grand Slam umpire.
+[folio] Rafa Nadal was born in Mallorca. Rafa Nadal is a professional tennis player. Nadal's win ratio is high. All players in the Big 3 are professionals who have a high win ratio. Nadal was not born in Mallorca.
+[folio] The USS Lyon was a US Navy ship involved in WWII. All ships involved in WWII are currently decommissioned or in a museum. The USS Lyon is currently decommissioned.
+[folio] All devices belonging to the company are connected to Google Home. All devices belonging to employees are connected to the company's wifi. All devices connected to Google Home are controlled by the managers. All devices that connect to the company's wifi are easy to operate. ModelXX belongs to employees. ModelXX is controlled by managers.
+[folio] John will go to the cinema if and only if Jack goes to the cinema today. Jack will go to the cinema if and only if Iron Man is on and the weather is not bad today. Some days in March have bad weather. Iron Man is on. It's March now. The weather is good today.
+[folio] Evangelos Eleftheriou is a Greek electrical engineer. Evangelos Eleftheriou worked for IBM in Zurich. If a company has employees working for them somewhere, then they have an office there. IBM is a company. IBM has an office in London or Zurich or both.
+[folio] All members of the university faculty are professors. All principal investigators are members of the university faculty. No professor is also an undergraduate student. Anyone pursuing a bachelor's degree is an undergraduate student. Leon is not pursuing a bachelor's degree, and he is not a principal investigator. If Leon is not pursuing a bachelor's degree, then he is a professor. Leon is a member of university faculty.
+[folio] A La Liga soccer team ranks higher than another La Liga soccer team if it receives more points. If there are two La Liga soccer teams and neither has more points than the other, then the team which receives more points from the games between the two teams ranks higher. Real Madrid and Barcelona are both La Liga soccer teams. Real Madrid received more points than Barcelona. Neither Real Madrid nor Barcelona received more points from the games between them. Real Madrid ranks higher than Barcelona.
+[folio] All books written by Neil Gaiman have sold more than one thousand copies. Some books that have won Hugo Awards are written by Neil Gaiman. Tomas has read all books written by Tolkien. Either Tomas has read Hamlet, or it has sold more than one thousand copies. Hamlet has either sold more than one thousand copies or it is written by Neil Gaiman. Hamlet has won a Hugo Award and is written by Tolkien.
+
+===== B_TRAIN / math =====
+[gsm8k] Amy bought a 15-foot spool of string to cut up into wicks for making candles. If she cuts up the entire string into an equal number of 6-inch and 12-inch wicks, what is the total number of wicks she will have cut?
+[svamp] If you had 33 cookies and each bag has 11 cookies. How many bags of cookies do you have?
+[svamp] A grocery store had 57 bottles of regular soda, 26 bottles of diet soda and 27 bottles of lite soda. How many bottles did they have total?
+[gsm8k] A one-way ticket costs $2. A 30-day pass costs $50. What's the minimum number of rides you will need to take every month so that the 30-day pass is strictly cheaper per ride?
+[gsm8k] Noah is a painter. He paints pictures and sells them at the park. He charges $60 for a large painting and $30 for a small painting. Last month he sold eight large paintings and four small paintings. If he sold twice as much this month, how much is his sales for this month?
+[gsm8k] Salvadore earned $1956. Santo earned half of what Salvadore earned. How much money did the two men earn together?
+[gsm8k] Bob can shuck 10 oysters in 5 minutes. How many oysters can he shuck in 2 hours?
+[gsm8k] Tony paid $7 for 2 dozen apples and 1 bunch of bananas. Arnold paid $5 for 1 dozen apples and 1 bunch of bananas. How much does a bunch of bananas cost?
+[svamp] The grasshopper, the frog and the mouse had a jumping contest. The grasshopper jumped 21 inches. The grasshopper jumped 25 inches farther than the frog and the mouse jumped 16 inches lesser than the frog. How much farther did the grasshopper jump than the mouse?
+[svamp] Jack received 3 emails in the afternoon, 5 emails in the morning and 16 emails in the evening. How many more emails did Jack receive in the morning than in the afternoon?
+[gsm8k] An adult panda can eat 138 pounds of bamboo each day. A baby panda can eat 50 pounds of bamboo a day. How many pounds of bamboo will the pandas eat in a week?
+[gsm8k] Rebecca runs a hair salon. She charges $30 for haircuts, $40 for perms, and $60 for dye jobs, but she has to buy a box of hair dye for $10 to dye every head of hair. Today, she has four haircuts, one perm, and two dye jobs scheduled. If she makes $50 in tips, how much money will she have in dollars at the end of the day?
+[gsm8k] Ten percent of Jonessa's pay goes to paying tax. If her pay is $500, how much is her take-home pay?
+[gsm8k] Jeremy buys 30 watermelons. He eats 3 watermelons per week. Each week he gives 2 to his dad. How many weeks will the watermelons last?
+[gsm8k] John takes 3 naps a week. Each nap is 2 hours long. In 70 days how many hours of naps does he take?
+
+===== B_TRAIN / code =====
+[stackoverflow] How do i get python's pprint to return a string instead of printing? In other words, what's the sprintf equivalent to pprint?
+[stackoverflow] django 1.8.13 'User' object has no attribute 'user' I have a problem with the method Login(), the variable 'user' if it contains the user but that method fails. could help detect the problem.
+[codealpaca] Classify a set of emails into 'spam' or 'not spam'. Email 1: Hello there, I noticed that you have not been making use of our sales offers lately, so I thought I'd remind you about our special offers and discounts for the month. Don't miss out!
+[codealpaca] You have been given a list of user details (Names, Addresses etc). Write a code to filter out the users whose age is more than 21. user_details = [ {'name': 'John Doe', 'age': 34, 'address': '123 Main Street'}, {'name': 'Jane Doe', 'age': 18, 'address': '456 Wallaby Way'}, {'name': 'Bob Smith', 'age': 21, 'address': '789 Ocean View'}, ]
+[codealpaca] Create a program in C++ that prints out all numbers from 1 to 100.
+[codealpaca] Create a method to sort a given array of integers without using any of the built-in sorting functions in JavaScript. array = [5, 4, 3, 2, 1]
+[stackoverflow] Winerror 3: File not found using ac2git I was using the ac2git tool to concert my accurev depot to git repository. I am getting the following error when running the command python ac2git.py after following the necessary steps, as instructed here . The error is quite vague and I can't seem to find any documentation on this tool that can help with the error. Has anyone faced this issue before?
+[stackoverflow] how to tell pylint to ignore certain imports? I'm developing software for Windows with Python. I am developing on Linux, and I am using Pylint to check my code. I can't get rid of the error: This is obvious - Python on Linux does not have this module. So, what do I have to put in my .pylintrc to ignore this error? Thanks in advance, Oz EDIT: Documentation says: Now I need to find how to use it ... Partial solution: I am still looking for a way to do via .pylintrc.
+[codealpaca] Find the errors in this HTML page. <html> <title> My Webpage </title> <body> <h2>Welcome!</h2> </head> </html>
+[stackoverflow] How to return keys in original order in a dict I'm reading in a file and storing the info in a dict as it reads from top to bottom. I don't want to print out in a wrong order compared to the original file. Also, a very small question: I remember seeing it somewhere a short form of the if and else statement: Do you know the exact form? Thanks.
+[stackoverflow] Why can I not output the output of range() to a file? where outf is a file gives me:
+[codealpaca] Write a code that takes the input of two strings, and returns the longest common substring in them.
+[codealpaca] Calculate the area of a circle whose radius is given by the value stored in the variable `radius`. radius = 5
+[mbpp] Write a function to find the number of flips required to make the given binary string a sequence of alternate characters.
+[mbpp] Write a function to add two integers. however, if the sum is between the given range it will return 20.
+
+===== B_TRAIN / logic =====
+[proofwriter] The bear is red. Red people are rough. The bear does not like the bear.
+[proofwriter] Bob is cold. Bob is quiet. Bob is rough. Charlie is quiet. Erin is cold. Erin is rough. Erin is young. Fiona is nice. Fiona is quiet. Fiona is red. Fiona is rough. Fiona is young. All cold people are round. If someone is round then they are young. Bob is nice.
+[folio] All young adults at the event like independence. All college students at the event are young adults. All Yale students at the event are college students. Everyone at the event is a Yale student or a Harvard student. All Harvard students at the event are diligent. Susan is at the event, and if Susan is a Harvard student, then she is a young adult. If Susan is a Yale student, then she does not like independence. Susan is not both diligent and likes independence.
+[proofwriter] Bob is big. Gary is big. Gary is young. Nice, big people are round. Big people are nice. Gary is not young.
+[folio] Plungers suck. Vacuums suck. Vampires suck. Space is a vacuum. A duster is a household appliance that doesn't suck. Space sucks.
+[proofwriter] Bob is furry. Charlie is quiet. Charlie is round. If something is furry and not red then it is not big. Bob is not furry.
+[proofwriter] Dave is furry. All cold, rough people are green. Dave is furry.
+[logiqa_nli] Transfer income refers to income from non-production and exchange processes, such as various forms of transfer income such as subsidies, gifts and inheritance income. Transfer income, like wages, owner profits, etc., belongs to the category of production and exchange processes is correct about transfer income.
+[proofwriter] Anne is round. Bob is green. Erin is red. Young, nice people are rough. Bob is green.
+[proofwriter] Bob is blue. If something is nice then it is red. Bob is not red.
+[proofwriter] Charlie is furry. Charlie is nice. Charlie is quiet. Charlie is rough. Charlie is round. Charlie is smart. Charlie is young. Fiona is rough. Fiona is smart. Harry is nice. Harry is quiet. Harry is smart. If someone is round then they are young. If someone is smart then they are nice. If someone is furry then they are quiet. Young people are round. Smart, rough people are furry. If someone is furry then they are young. Fiona is round.
+[proofwriter] Anne is quiet. If something is quiet then it is rough. Anne is quiet.
+[logiqa_nli] Virtual expression: refers to a way of expressing imaginary rather than real occurrences. If you connect the brighter stars in Sagittarius, it looks like a small spoon is not virtual expressions.
+[proofwriter] Bob is big. Bob is round. Bob is white. All round things are rough. Bob is rough.
+[proofwriter] Bob is green. Bob is nice. Bob is quiet. Erin is furry. Gary is rough. Harry is nice. Harry is not rough. If Bob is quiet then Bob is rough. All smart, rough people are not cold. Harry is not green.

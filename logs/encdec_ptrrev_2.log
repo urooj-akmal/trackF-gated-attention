@@ -1,0 +1,46 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+encdec3_ptr_rev_none_seed2: train 7090  dev 373  test 1316  vocab 6404  test unk-rate 0.0197
+params 8,947,717  pointer=True
+epoch  1  train 1.9634  dev 1.4071  dev exact-match 0.054
+epoch  2  train 1.3741  dev 1.3252  dev exact-match 0.056
+epoch  3  train 1.3016  dev 1.1871  dev exact-match 0.118
+epoch  4  train 1.2668  dev 1.1235  dev exact-match 0.169
+epoch  5  train 1.2215  dev 1.1265  dev exact-match 0.142
+epoch  6  train 1.1981  dev 1.1832  dev exact-match 0.105
+epoch  7  train 1.1654  dev 1.0980  dev exact-match 0.166
+epoch  8  train 1.1206  dev 1.0960  dev exact-match 0.142
+epoch  9  train 1.0950  dev 1.0215  dev exact-match 0.174
+epoch 10  train 1.0579  dev 0.9773  dev exact-match 0.209
+epoch 11  train 1.0246  dev 1.0105  dev exact-match 0.198
+epoch 12  train 0.9843  dev 0.9089  dev exact-match 0.287
+epoch 13  train 0.9419  dev 1.0714  dev exact-match 0.185
+epoch 14  train 0.9097  dev 1.0031  dev exact-match 0.225
+epoch 15  train 0.8759  dev 1.0899  dev exact-match 0.177
+epoch 16  train 0.8384  dev 1.0603  dev exact-match 0.169
+epoch 17  train 0.8014  dev 0.9529  dev exact-match 0.231
+epoch 18  train 0.7670  dev 0.9718  dev exact-match 0.279
+epoch 19  train 0.7295  dev 1.0689  dev exact-match 0.247
+epoch 20  train 0.7041  dev 1.1543  dev exact-match 0.193
+early stop after epoch 20 (best epoch 12)
+
+best dev epoch 12 (dev EM 0.287)   TEST loss 0.9461   TEST exact-match 0.258  (n=1316)
+baseline 'last number in the trace' exact-match: 0.973
+mean p_gen on test answers: 0.009  (near 0 = the model copies from the trace)
+
+SANITY 1 (qualitative): 3 test examples
+  src (last 110 chars): ...'Janet sells 16 - 3 - 4 = 9 duck eggs a day.\nShe makes 9 * 2 = $18 every day at the farmer’s market.'
+  gold '18'   predicted '12'
+  src (last 110 chars): ...'It takes 2/2=1 bolt of white fiber\nSo the total amount of fabric is 2+1=3 bolts of fabric'
+  gold '3'   predicted '3'
+  src (last 110 chars): ...'0*1.5=120000\nSo the new value of the house is 120000+80000=$200000\nSo he made a profit of 200000-130000=$70000'
+  gold '70000'   predicted '7000000'
+SANITY 2 encoder padding invariance: True
+SANITY 3 decoder causality (earlier unchanged / later changed): True / True
+SANITY 4 source is used (changing a source token changes the output): True
+SANITY 5 wrong-source ablation: 0.012  (vs 0.258 with the right source)
+errors: 977 of 1316; first 5:
+   {'src_tail': 'Janet sells 16 - 3 - 4 = 9 duck eggs a day.\nShe makes 9 * 2 = $18 every day at the farmer’s market.', 'gold': '18', 'pred': '12'}
+   {'src_tail': 'se by 80000*1.5=120000\nSo the new value of the house is 120000+80000=$200000\nSo he made a profit of 200000-130000=$70000', 'gold': '70000', 'pred': '7000000'}
+   {'src_tail': 'f feed in the morning, and 25 cups in the afternoon, then the final meal would require 60-15-25=20 cups of chicken feed.', 'gold': '20', 'pred': '50'}
+   {'src_tail': 'riced glasses, Kylar will pay 8 * 5 = $40.\nSo in total Kylar needs to pay 24 + 40 = $64 for the glasses he wants to buy.', 'gold': '64', 'pred': '4'}
+   {'src_tail': 'eep as Charleston, which is 2 * 80 sheep = 160 sheep\nTogether, the three has 20 sheep + 160 sheep + 80 sheep = 260 sheep', 'gold': '260', 'pred': '2222222222222220'}

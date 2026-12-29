@@ -1,0 +1,51 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+encdec3_ptr_rev_none_seed1: train 7090  dev 373  test 1316  vocab 6404  test unk-rate 0.0197
+params 8,947,717  pointer=True
+epoch  1  train 1.9370  dev 1.4415  dev exact-match 0.064
+epoch  2  train 1.3797  dev 1.2479  dev exact-match 0.097
+epoch  3  train 1.3088  dev 1.2859  dev exact-match 0.121
+epoch  4  train 1.2733  dev 1.0904  dev exact-match 0.188
+epoch  5  train 1.2374  dev 1.1558  dev exact-match 0.129
+epoch  6  train 1.2007  dev 1.1545  dev exact-match 0.137
+epoch  7  train 1.1701  dev 1.1884  dev exact-match 0.126
+epoch  8  train 1.1352  dev 1.1203  dev exact-match 0.142
+epoch  9  train 1.1072  dev 1.0348  dev exact-match 0.228
+epoch 10  train 1.0621  dev 1.0454  dev exact-match 0.204
+epoch 11  train 1.0402  dev 1.0122  dev exact-match 0.233
+epoch 12  train 1.0007  dev 0.9387  dev exact-match 0.282
+epoch 13  train 0.9541  dev 0.9527  dev exact-match 0.260
+epoch 14  train 0.9275  dev 0.9884  dev exact-match 0.217
+epoch 15  train 0.8831  dev 1.0082  dev exact-match 0.263
+epoch 16  train 0.8572  dev 0.9890  dev exact-match 0.244
+epoch 17  train 0.8222  dev 0.9381  dev exact-match 0.308
+epoch 18  train 0.8029  dev 1.0555  dev exact-match 0.217
+epoch 19  train 0.7614  dev 1.1592  dev exact-match 0.193
+epoch 20  train 0.7225  dev 1.0311  dev exact-match 0.257
+epoch 21  train 0.6901  dev 1.0100  dev exact-match 0.257
+epoch 22  train 0.6628  dev 1.1135  dev exact-match 0.236
+epoch 23  train 0.6337  dev 1.0775  dev exact-match 0.260
+epoch 24  train 0.6037  dev 1.1030  dev exact-match 0.239
+epoch 25  train 0.5791  dev 1.2282  dev exact-match 0.217
+early stop after epoch 25 (best epoch 17)
+
+best dev epoch 17 (dev EM 0.308)   TEST loss 0.9901   TEST exact-match 0.257  (n=1316)
+baseline 'last number in the trace' exact-match: 0.973
+mean p_gen on test answers: 0.016  (near 0 = the model copies from the trace)
+
+SANITY 1 (qualitative): 3 test examples
+  src (last 110 chars): ...'Janet sells 16 - 3 - 4 = 9 duck eggs a day.\nShe makes 9 * 2 = $18 every day at the farmer’s market.'
+  gold '18'   predicted '18'
+  src (last 110 chars): ...'It takes 2/2=1 bolt of white fiber\nSo the total amount of fabric is 2+1=3 bolts of fabric'
+  gold '3'   predicted '3'
+  src (last 110 chars): ...'0*1.5=120000\nSo the new value of the house is 120000+80000=$200000\nSo he made a profit of 200000-130000=$70000'
+  gold '70000'   predicted '37000'
+SANITY 2 encoder padding invariance: True
+SANITY 3 decoder causality (earlier unchanged / later changed): True / True
+SANITY 4 source is used (changing a source token changes the output): True
+SANITY 5 wrong-source ablation: 0.015  (vs 0.257 with the right source)
+errors: 978 of 1316; first 5:
+   {'src_tail': 'se by 80000*1.5=120000\nSo the new value of the house is 120000+80000=$200000\nSo he made a profit of 200000-130000=$70000', 'gold': '70000', 'pred': '37000'}
+   {'src_tail': 'He sprints 3*3=9 times\nSo he runs 9*60=540 meters', 'gold': '540', 'pred': '450'}
+   {'src_tail': 'f feed in the morning, and 25 cups in the afternoon, then the final meal would require 60-15-25=20 cups of chicken feed.', 'gold': '20', 'pred': '50'}
+   {'src_tail': 'riced glasses, Kylar will pay 8 * 5 = $40.\nSo in total Kylar needs to pay 24 + 40 = $64 for the glasses he wants to buy.', 'gold': '64', 'pred': '4'}
+   {'src_tail': 'eep as Charleston, which is 2 * 80 sheep = 160 sheep\nTogether, the three has 20 sheep + 160 sheep + 80 sheep = 260 sheep', 'gold': '260', 'pred': '600'}

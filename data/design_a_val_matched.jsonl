@@ -1,0 +1,54 @@
+{"text": "Commodity is the product of labor produced for exchange. The vegetables that Zhao grows in front of the house for his own consumption is not a commodity.", "source": "logiqa_nli", "label": 2}
+{"text": "Most serious students are happy students, and most serious students go to graduate school. Furthermore, all students who go to graduate school are overworked. Some happy students are overworked can be properly inferred from the statements above.", "source": "logiqa_nli", "label": 2}
+{"text": "Write a python function to calculate the sum of the numbers in a list between the indices of a specified range.", "source": "mbpp", "label": 1}
+{"text": "Not all people can become civil servants. There must be some people who can't be civil servants can be inferred.", "source": "logiqa_nli", "label": 2}
+{"text": "There are 142 bananas and 356 oranges in Philip's collection. If the bananas are organized into 47 groups and oranges are organized into 178 groups. How big is each group of oranges?", "source": "svamp", "label": 0}
+{"text": "Write a function to find the occurence of characters 'std' in the given string 1. list item 1. list item 1. list item 2. list item 2. list item 2. list item", "source": "mbpp", "label": 1}
+{"text": "Law refers to the inevitable connection between things. This connection keeps recurring and often works under certain conditions. The Earth goes around the sun is not a law.", "source": "logiqa_nli", "label": 2}
+{"text": "Chairman: if Xiao Li is promoted, Xiao Sun will not be promoted. Xiao Li and Xiao Sun can't be promoted is in line with the chairman's opinion.", "source": "logiqa_nli", "label": 2}
+{"text": "After a typhoon, 13 trees in Haley's backyard died. If she had grown 3 trees initially. How many more trees died in the typhoon than those that survived?", "source": "svamp", "label": 0}
+{"text": "At the dinosaur excavation site in Xinjiang, experts predict that dinosaur skulls may be found. The proposition 'Not necessarily find dinosaur skulls' has the same meaning as an expert.", "source": "logiqa_nli", "label": 2}
+{"text": "Write a function to find the top k integers that occur most frequently from given lists of sorted and distinct integers using heap queue algorithm.", "source": "mbpp", "label": 1}
+{"text": "Write a function to find the number of possible sequences of length n such that each of the next element is greater than or equal to twice of the previous element but less than or equal to m.", "source": "mbpp", "label": 1}
+{"text": "Bobby ate 38 pieces of candy. Then he ate 36 more. He also ate 16 pieces of chocolate. How many more pieces of candy than chocolate did Bobby eat?", "source": "svamp", "label": 0}
+{"text": "Day is Xiao Hong's birthday, the day after tomorrow is Xiao Wei's birthday. Their birthdays are equally far away from Sunday. Today is Tuesday if the above expression is true.", "source": "logiqa_nli", "label": 2}
+{"text": "Jonah emotion means that people are afraid to do what they can do well in the face of the success they will achieve, or even evade the realization of their potential. Xiao Lu's mood belongs to Jonah's mood.", "source": "logiqa_nli", "label": 2}
+{"text": "Write a function to find the number of subsequences having product smaller than k for the given non negative array.", "source": "mbpp", "label": 1}
+{"text": "Write a function to find the minimum cost path to reach (m, n) from (0, 0) for the given cost matrix cost[][] and a position (m, n) in cost[][].", "source": "mbpp", "label": 1}
+{"text": "Write a function that matches a string that has an 'a' followed by anything, ending in 'b' by using regex.", "source": "mbpp", "label": 1}
+{"text": "Paul sold some books in a garage sale leaving him with 27 books. If he had 136 books initially. How many books did he sell?", "source": "svamp", "label": 0}
+{"text": "Write a python function to check whether the frequency of each digit is less than or equal to the digit itself.", "source": "mbpp", "label": 1}
+{"text": "Bobby had 32 pieces of candy. He ate some pieces of candy. If he has 20 pieces of candy left. How many pieces of candy did Bobby eat?", "source": "svamp", "label": 0}
+{"text": "Carol was sending out birthday invitations to 12 friends. She bought 3 packs each one having the same number of invitations. How many invitations are in each pack?", "source": "svamp", "label": 0}
+{"text": "After resting they decided to go for a swim. The depth of the water is 9 times Dean's height. If Ron is 15 feet tall and Dean is 6 feet shorter than Ron. How deep was the water?", "source": "svamp", "label": 0}
+{"text": "Write a function to find the maximum difference between the number of 0s and number of 1s in any sub-string of the given binary string.", "source": "mbpp", "label": 1}
+{"text": "Write a function to calculate the difference between the squared sum of first n natural numbers and the sum of squared first n natural numbers.", "source": "mbpp", "label": 1}
+{"text": "Xiao Sun cannot swim and play tennis. According to the above statement, Xiao Sun can swim, but he cannot play tennis must be true.", "source": "logiqa_nli", "label": 2}
+{"text": "For Gwen's birthday she received 7 dollars. She spent some money and has 5 dollars left with her. How much money did she spend?", "source": "svamp", "label": 0}
+{"text": "Rebecca wants to split a collection of eggs into 4 groups. Rebecca has 8 eggs and 6 marbles. How many eggs will each group have?", "source": "svamp", "label": 0}
+{"text": "If all primate brains may have frontal cortex is true, It is possible that not all primate brains have frontal cortex must be true.", "source": "logiqa_nli", "label": 2}
+{"text": "All that is beautiful is true, all that is true is beyond doubt and beautiful things are existing. Everything that is true is beautiful can be inferred.", "source": "logiqa_nli", "label": 2}
+{"text": "Ed had 30 more marbles than Doug. Ed lost 21 of his marbles at the playground. If Ed had 91 marbles. How many more marbles did Ed have than Doug then?", "source": "svamp", "label": 0}
+{"text": "Jake has 5 fewer peaches than Steven. Steven has 18 more peaches than Jill. If Jill has 87 peaches. How many more peaches does Jake have than Jill?", "source": "svamp", "label": 0}
+{"text": "Baker made 126 cakes and 48 pastries. If he sold 115 cakes and 81 pastries. How many more cakes than pastries did baker make?", "source": "svamp", "label": 0}
+{"text": "Write a function to remove tuple elements that occur more than once and replace the duplicates with some custom value.", "source": "mbpp", "label": 1}
+{"text": "Dan has $ 4. He bought 99 candy bar for $ 3 each one costing the same amount of money. How much money is left?", "source": "svamp", "label": 0}
+{"text": "It is impossible that all Hong Kong people can speak Mandarin. Inevitably, all Hong Kong people can't speak Mandarin has the closest meaning to the above judgment.", "source": "logiqa_nli", "label": 2}
+{"text": "Adam could fit 10 action figures on each shelf in his room. His room has could hold 8 action figures. How many total shelves did his room have?", "source": "svamp", "label": 0}
+{"text": "Debby bought 264 water bottles when they were on sale. If she drank 15 bottles a day for 11 days. How many bottles does she have left?", "source": "svamp", "label": 0}
+{"text": "Some members of a gymnastics team are from Guangxi. The objects of the above judgment are all members of a gymnastics team.", "source": "logiqa_nli", "label": 2}
+{"text": "Synaesthesia is a psychological phenomenon in which one sense causes another to change. The bedroom is decorated with warm colors to make people feel warm takes advantage of synaesthesia.", "source": "logiqa_nli", "label": 2}
+{"text": "Write a function to find the maximum sum of increasing subsequence from prefix till ith index and also including a given kth element which is after i, i.e., k > i .", "source": "mbpp", "label": 1}
+{"text": "In a trial, the judges voted for all the contestants, All the contestants got at least one pass ticket can be deduced from this.", "source": "logiqa_nli", "label": 2}
+{"text": "Write a python function to check whether the given number can be represented as sum of non-zero powers of 2 or not.", "source": "mbpp", "label": 1}
+{"text": "Every day Ryan spends 4 hours on learning english and 6 hours on learning chinese. If he learns for 86 days. How many hours does he spend on learning english and chinese each day?", "source": "svamp", "label": 0}
+{"text": "Write a python function to find the difference between sum of cubes of first n natural numbers and the sum of first n natural numbers.", "source": "mbpp", "label": 1}
+{"text": "Write a python function to check whether the roots of a quadratic equation are numerically equal but opposite in sign or not.", "source": "mbpp", "label": 1}
+{"text": "Low carbon transportation refers to low carbon dioxide emission, low energy consumption, less pollution and environment-friendly transportation. Take a taxi does not belong to low-carbon transportation", "source": "logiqa_nli", "label": 2}
+{"text": "Paige was helping her mom plant flowers and they put 10 seeds in each flower bed. If they planted 60 seeds altogther. How many flower beds did they have?", "source": "svamp", "label": 0}
+{"text": "Harbin people are all northerners, and some Harbin people are not workers. If the above proposition is correct, some workers must also be northerners.", "source": "logiqa_nli", "label": 2}
+{"text": "Convergence means that in the process of social interaction, one party can grasp the psychological state of the other party and experience the other's psychology in a place. Convergence is 'We're both miserable people in the same miserable situation.'", "source": "logiqa_nli", "label": 2}
+{"text": "Write a function to find the largest sum of contiguous array in the modified array which is formed by repeating the given array k times.", "source": "mbpp", "label": 1}
+{"text": "Write a function to find a path with the maximum average over all existing paths for the given square matrix of size n*n.", "source": "mbpp", "label": 1}
+{"text": "Write a function to find out the number of ways of painting the fence such that at most 2 adjacent posts have the same color for the given fence with n posts and k colors.", "source": "mbpp", "label": 1}
+{"text": "There are 18 bananas in Philip's banana collection. If the bananas are organized into groups of size 2. How many groups are there?", "source": "svamp", "label": 0}

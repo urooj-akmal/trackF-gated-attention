@@ -1,0 +1,189 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 18944.77it/s]
+full_off_s1: LoRA 18,464,768  gate 0
+examples kept: train 600  val 40
+epoch 1  val 0.5652
+epoch 2  val 0.5353
+epoch 3  val 0.5363
+saved research_runs/full_off_s1
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 14128.57it/s]
+full_off_s1: 16/1319
+full_off_s1: 32/1319
+full_off_s1: 48/1319
+full_off_s1: 64/1319
+full_off_s1: 80/1319
+full_off_s1: 96/1319
+full_off_s1: 112/1319
+full_off_s1: 128/1319
+full_off_s1: 144/1319
+full_off_s1: 160/1319
+full_off_s1: 176/1319
+full_off_s1: 192/1319
+full_off_s1: 208/1319
+full_off_s1: 224/1319
+full_off_s1: 240/1319
+full_off_s1: 256/1319
+full_off_s1: 272/1319
+full_off_s1: 288/1319
+full_off_s1: 304/1319
+full_off_s1: 320/1319
+full_off_s1: 336/1319
+full_off_s1: 352/1319
+full_off_s1: 368/1319
+full_off_s1: 384/1319
+full_off_s1: 400/1319
+full_off_s1: 416/1319
+full_off_s1: 432/1319
+full_off_s1: 448/1319
+full_off_s1: 464/1319
+full_off_s1: 480/1319
+full_off_s1: 496/1319
+full_off_s1: 512/1319
+full_off_s1: 528/1319
+full_off_s1: 544/1319
+full_off_s1: 560/1319
+full_off_s1: 576/1319
+full_off_s1: 592/1319
+full_off_s1: 608/1319
+full_off_s1: 624/1319
+full_off_s1: 640/1319
+full_off_s1: 656/1319
+full_off_s1: 672/1319
+full_off_s1: 688/1319
+full_off_s1: 704/1319
+full_off_s1: 720/1319
+full_off_s1: 736/1319
+full_off_s1: 752/1319
+full_off_s1: 768/1319
+full_off_s1: 784/1319
+full_off_s1: 800/1319
+full_off_s1: 816/1319
+full_off_s1: 832/1319
+full_off_s1: 848/1319
+full_off_s1: 864/1319
+full_off_s1: 880/1319
+full_off_s1: 896/1319
+full_off_s1: 912/1319
+full_off_s1: 928/1319
+full_off_s1: 944/1319
+full_off_s1: 960/1319
+full_off_s1: 976/1319
+full_off_s1: 992/1319
+full_off_s1: 1008/1319
+full_off_s1: 1024/1319
+full_off_s1: 1040/1319
+full_off_s1: 1056/1319
+full_off_s1: 1072/1319
+full_off_s1: 1088/1319
+full_off_s1: 1104/1319
+full_off_s1: 1120/1319
+full_off_s1: 1136/1319
+full_off_s1: 1152/1319
+full_off_s1: 1168/1319
+full_off_s1: 1184/1319
+full_off_s1: 1200/1319
+full_off_s1: 1216/1319
+full_off_s1: 1232/1319
+full_off_s1: 1248/1319
+full_off_s1: 1264/1319
+full_off_s1: 1280/1319
+full_off_s1: 1296/1319
+full_off_s1: 1312/1319
+full_off_s1: 1319/1319
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 17811.10it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (252051 > 131072). Running this sequence through the model will result in indexing errors
+{"tokens_per_second": 626.3482691967363, "strict": 0.6557998483699773, "lenient": 0.6626231993934799, "format": 0.8946171341925702, "truncated": 0.10538286580742987, "tokens": 587.0204700530705, "rep4": 0.2178363936658018, "nll": 1.2454451525455357}
+{'512': (0.347, 0.347), '1024': (0.34, 0.34), '2048': (0.332, 0.332)}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 13267.03it/s]
+full_off_s1: 4/150
+full_off_s1: 8/150
+full_off_s1: 12/150
+full_off_s1: 16/150
+full_off_s1: 20/150
+full_off_s1: 24/150
+full_off_s1: 28/150
+full_off_s1: 32/150
+full_off_s1: 36/150
+full_off_s1: 40/150
+full_off_s1: 44/150
+full_off_s1: 48/150
+full_off_s1: 52/150
+full_off_s1: 56/150
+full_off_s1: 60/150
+full_off_s1: 64/150
+full_off_s1: 68/150
+full_off_s1: 72/150
+full_off_s1: 76/150
+full_off_s1: 80/150
+full_off_s1: 84/150
+full_off_s1: 88/150
+full_off_s1: 92/150
+full_off_s1: 96/150
+full_off_s1: 100/150
+full_off_s1: 104/150
+full_off_s1: 108/150
+full_off_s1: 112/150
+full_off_s1: 116/150
+full_off_s1: 120/150
+full_off_s1: 124/150
+full_off_s1: 128/150
+full_off_s1: 132/150
+full_off_s1: 136/150
+full_off_s1: 140/150
+full_off_s1: 144/150
+full_off_s1: 148/150
+full_off_s1: 150/150
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 15145.29it/s]
+{"tokens_per_second": 134.06315912092973, "strict": 0.5133333333333333, "lenient": 0.52, "format": 0.7533333333333333, "truncated": 0.24666666666666667, "tokens": 696.7, "rep4": 0.28037503028669275}
+{'512': (0.409, 0.409)}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 16987.30it/s]
+full_off_s1: 4/150
+full_off_s1: 8/150
+full_off_s1: 12/150
+full_off_s1: 16/150
+full_off_s1: 20/150
+full_off_s1: 24/150
+full_off_s1: 28/150
+full_off_s1: 32/150
+full_off_s1: 36/150
+full_off_s1: 40/150
+full_off_s1: 44/150
+full_off_s1: 48/150
+full_off_s1: 52/150
+full_off_s1: 56/150
+full_off_s1: 60/150
+full_off_s1: 64/150
+full_off_s1: 68/150
+full_off_s1: 72/150
+full_off_s1: 76/150
+full_off_s1: 80/150
+full_off_s1: 84/150
+full_off_s1: 88/150
+full_off_s1: 92/150
+full_off_s1: 96/150
+full_off_s1: 100/150
+full_off_s1: 104/150
+full_off_s1: 108/150
+full_off_s1: 112/150
+full_off_s1: 116/150
+full_off_s1: 120/150
+full_off_s1: 124/150
+full_off_s1: 128/150
+full_off_s1: 132/150
+full_off_s1: 136/150
+full_off_s1: 140/150
+full_off_s1: 144/150
+full_off_s1: 148/150
+full_off_s1: 150/150
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 18245.49it/s]
+{"tokens_per_second": 87.76080260704467, "strict": 0.5533333333333333, "lenient": 0.5666666666666667, "format": 0.86, "truncated": 0.14, "tokens": 649.9866666666667, "rep4": 0.24674892196215878}
+{'512': (0.409, 0.409)}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 20554.65it/s]
+full_off_s1: 1/40
+full_off_s1: 2/40
+full_off_s1: 3/40
+full_off_s1: 4/40

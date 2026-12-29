@@ -1,0 +1,14 @@
+
+Q: Kylar went to the store to buy glasses for his new apartment. One glass costs $5, but every second glass costs only 60% of the price. Kylar wants to b 
+gold: 64 | predicted: None 
+output: the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost of the cost
+
+Q: Claire makes a 3 egg omelet every morning for breakfast.  How many dozens of eggs will she eat in 4 weeks? 
+gold: 7 | predicted: 24 
+output: she eats 3 * 4 = 1 2 eggs .
+she eats 1 2 * 2 = 2 4 eggs .
+# # # # 2 4
+
+Q: A candle melts by 2 centimeters every hour that it burns. How many centimeters shorter will a candle be after burning from 1:00 PM to 5:00 PM? 
+gold: 8 | predicted: None 
+output: the number of hours is 2 0 0 0 0 0 0 0 0 / hour = 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 

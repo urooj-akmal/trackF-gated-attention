@@ -1,0 +1,27 @@
+design a: train 900  val 900  vocab 2512  val unk-rate 0.225  seed 3  gate none
+params: 718723
+epoch  1  train 1.0120  val 0.9421  acc 0.716
+epoch  2  train 0.7054  val 0.6357  acc 0.870
+epoch  3  train 0.4450  val 0.1875  acc 0.962
+epoch  4  train 0.1899  val 0.0995  acc 0.967
+epoch  5  train 0.1102  val 0.0656  acc 0.981
+epoch  6  train 0.0788  val 0.0733  acc 0.974
+epoch  7  train 0.0576  val 0.0602  acc 0.977
+epoch  8  train 0.0384  val 0.0625  acc 0.979
+epoch  9  train 0.0267  val 0.0751  acc 0.973
+epoch 10  train 0.0171  val 0.1020  acc 0.964
+
+FINAL accuracy: 0.964
+per-class recall:
+  math  1.000  (n=300)
+  code  0.987  (n=300)
+  logic 0.907  (n=300)
+recall by class x length bin (n in brackets):
+                 short        medium          long
+  math      1.000[ 12]    1.000[275]    1.000[ 13]
+  code      0.989[277]    0.955[ 22]    1.000[  1]
+  logic     1.000[ 11]    0.861[ 72]    0.917[217]
+confusion (rows = true, cols = predicted: math code logic):
+  math  [300, 0, 0]
+  code  [0, 296, 4]
+  logic [0, 28, 272]

@@ -1,0 +1,6 @@
+# Versions the offline tests in this folder ran with (the GPU run may differ; run_all.sh records yours).
+torch==2.16.0
+transformers==4.51.3
+peft==0.22.0
+accelerate
+datasets

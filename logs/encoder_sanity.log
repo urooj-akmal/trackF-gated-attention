@@ -1,0 +1,11 @@
+CHECK 1: hand-written sentences
+  math  1.00  A farmer has 12 cows and buys 7 more. How many cows does he have now?
+  code  1.00  Write a function that checks whether a string is a palindrome.
+  math  0.61  All birds can fly. A penguin is a bird. Therefore, a penguin can fly. Is the argument valid?
+  math  0.98  Why does my for loop in JavaScript skip the last element of the array?
+  math  0.83  If every member of the club is a student and Maria is a member, what follows about Maria?
+  math  1.00  Tom is twice as old as Ann, and Ann is 9. What is the sum of their ages?
+CHECK 2: padding must not change the answer
+  pad-invariant: True
+CHECK 3: unknown words
+  nonsense words -> code 1.00 (low confidence is good)

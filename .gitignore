@@ -1,0 +1,13 @@
+venv/
+_junk/
+_archive_old/
+__pycache__/
+data/
+outputs/
+gsm8k.json
+.env
+*.safetensors
+research_runs/full_off_s1/
+results/gpt_*.pt
+data/big_gsm.jsonl
+results_first_pass.zip
