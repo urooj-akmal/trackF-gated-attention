@@ -17,6 +17,7 @@ HF_REPO=uroojakmal/trackF-gated-attention bash eval_trackF.sh
 ## Main results
 | Experiment | Result |
 |---|---|
+| Phase 2 accuracy on 150 test problems (base / LoRA / LoRA+GRPO) | 24.7% / 58.0% / 68.0% |
 | Released 1B models, first-token mass (none / headwise / elementwise) | 0.373 / 0.044 / 0.008 |
 | Same models, GSM8K accuracy on 200 problems, 4-shot | 58.5% / 61.0% / 54.5% |
 | Retrofit into Qwen2.5-1.5B, last-number accuracy (no gate / gate) | 65.0% / 64.7% |
@@ -71,6 +72,17 @@ python -c "from datasets import load_dataset; import json; d=load_dataset('opena
 ```
 ```bash
 PYTHONPATH=~/tf451 python research/official_eval.py --root ~/ga_models --pkg ~/gapkg --n 200
+```
+
+Second stage, GRPO with rule-based rewards (needs `trl==1.14.2`):
+```bash
+python phase2/grpo.py
+```
+```bash
+python phase2/eval.py --name grpo --adapter outputs/lora_grpo --max_new 1200
+```
+```bash
+python phase2/compare.py lora_1200 grpo
 ```
 
 ## Environment
