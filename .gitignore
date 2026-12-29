@@ -11,3 +11,5 @@ research_runs/full_off_s1/
 results/gpt_*.pt
 data/big_gsm.jsonl
 results_first_pass.zip
+_junk/
+_archive_old/
